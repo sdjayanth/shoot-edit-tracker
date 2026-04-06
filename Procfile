@@ -1,0 +1,1 @@
+worker: python shoot_edit_tracker_bot.py
